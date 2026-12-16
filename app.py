@@ -4,7 +4,6 @@ giay_con = 30
 hang_doi = []  
 
 
-
 def gui_lenh_in(ma_sv, so_trang):
     if not isinstance(so_trang, int) or isinstance(so_trang, bool):
         return False
